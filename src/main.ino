@@ -92,11 +92,11 @@ h1{font-size:20px;margin:0 0 4px}.sub{color:#8d99a8;font-size:12px;margin:0 0 18
 .switch input:disabled + .slider{opacity:.5;cursor:default}.footer{color:#5f6b7a;font-size:11px;margin-top:18px;text-align:center}
 </style></head>
 <body><main>
-<h1>T-2CAN</h1><p class="sub">双路监视 · CAN A=Chassis · CAN B=Vehicle</p>
+<h1>T-2CAN</h1><p class="sub">双路监视 · CAN A 底盘 · CAN B 整车</p>
 <section class="card">
   <div class="heading"><span>连接状态</span><span class="badge" id="linkBadge">未连接</span></div>
-  <div class="row"><span class="lbl">CAN A · CHASSIS</span><span class="val"><span class="dot" id="dA"></span><span id="vA">—</span></span></div>
-  <div class="row"><span class="lbl">CAN B · VEHICLE</span><span class="val"><span class="dot" id="dB"></span><span id="vB">—</span></span></div>
+  <div class="row"><span class="lbl">CAN A · 底盘</span><span class="val"><span class="dot" id="dA"></span><span id="vA">—</span></span></div>
+  <div class="row"><span class="lbl">CAN B · 整车</span><span class="val"><span class="dot" id="dB"></span><span id="vB">—</span></span></div>
 </section>
 <section class="card">
   <div class="heading" style="margin-bottom:0"><span>功能开关</span></div>
